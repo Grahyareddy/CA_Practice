@@ -1,0 +1,9 @@
+Software Requirements Specification (SRS)
+Project Name: Project Management System
+1. Introduction
+2. Purpose
+3. Scope
+4. Functional Requirements
+5. Non-Functional Requirements
+6. Hardware Requirements
+7. Software Requirements
